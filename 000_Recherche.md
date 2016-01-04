@@ -1,2 +1,3 @@
 # Navigation
-* verschiedene Navigationen für Mobil/Desktop - [http://stackoverflow.com/questions/19896309/using-bootstrap-3-how-do-you-have-a-completely-different-navbar-for-mobile-rath](http://stackoverflow.com/questions/19896309/using-bootstrap-3-how-do-you-have-a-completely-different-navbar-for-mobile-rath)
+* verschiedene Navigationen für Mobil/Desktop - [stackoverflow](http://stackoverflow.com/questions/19896309/using-bootstrap-3-how-do-you-have-a-completely-different-navbar-for-mobile-rath)
+* Sticky Navigation after scolling down - [codepen](http://codepen.io/Guilh/pen/JLKbn), [teamtreehouse](https://teamtreehouse.com/community/forum-tip-create-a-sticky-navigation-with-css-and-jquery-2)
