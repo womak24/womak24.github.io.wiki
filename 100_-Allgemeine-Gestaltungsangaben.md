@@ -6,6 +6,14 @@
 **Anpassungen des Themes**
 
 * Schriftfamilie: Open Sans
-* Überschriften: saxMono
-* Schriftgröße:
-* BaseLineHeight:
+* Überschriften: saxMono (WOMAK-Logo Schriftzug)
+* Schriftgröße: erstmal Theme-Voreinstellungen
+* BaseLineHeight: erstmal Theme-Voreinstellungen
+
+**Farben rgb-Modus**
+* Blau I (dunkel): 56 | 128 | 194 (#3880c2)
+* Blau II: 119 | 160 | 208 (#77a0d0)
+* Blau III: 159 | 187 | 222 (#9fbbde)
+* Blau IV (hell): 195 | 211 | 233 (#c3d3e9)
+
+* Orange: 243 | 156 | 18 (#c3d3e9)
