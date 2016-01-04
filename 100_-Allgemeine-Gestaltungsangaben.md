@@ -13,7 +13,7 @@
 **Farben rgb-Modus**
 * Schriftfarbe: 64 | 64 | 64 (#404040)
 * Blau I (dunkel): 56 | 128 | 194 (#3880c2)
-* Blau II: 119 | 160 | 208 (#77a0d0)
-* Blau III: 159 | 187 | 222 (#9fbbde)
+* Blau II (helleres dunkel): 119 | 160 | 208 (#77a0d0)
+* Blau III (dunkleres hell): 159 | 187 | 222 (#9fbbde)
 * Blau IV (hell): 195 | 211 | 233 (#c3d3e9)
 * Orange: 243 | 156 | 18 (#c3d3e9)
