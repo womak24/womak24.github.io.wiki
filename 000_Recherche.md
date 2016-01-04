@@ -1,0 +1,2 @@
+# Navigation
+* verschiedene Navigationen für Mobil/Desktop - [http://stackoverflow.com/questions/19896309/using-bootstrap-3-how-do-you-have-a-completely-different-navbar-for-mobile-rath](http://stackoverflow.com/questions/19896309/using-bootstrap-3-how-do-you-have-a-completely-different-navbar-for-mobile-rath)
