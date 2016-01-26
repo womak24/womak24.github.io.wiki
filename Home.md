@@ -11,3 +11,5 @@
 
 # Hilfreiche Links
 * [http://glyphsearch.com/](http://glyphsearch.com/)
+* [Breakpoints](https://responsivedesign.is/articles/why-you-dont-need-device-specific-breakpoints)
+* [Media query breakpoints](https://responsivedesign.is/develop/browser-feature-support/media-queries-for-common-device-breakpoints)
