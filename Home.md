@@ -13,3 +13,4 @@
 * [http://glyphsearch.com/](http://glyphsearch.com/)
 * [Breakpoints](https://responsivedesign.is/articles/why-you-dont-need-device-specific-breakpoints)
 * [Media query breakpoints](https://responsivedesign.is/develop/browser-feature-support/media-queries-for-common-device-breakpoints)
+* [H1](http://webdesign.tutsplus.com/articles/the-truth-about-multiple-h1-tags-in-the-html5-era--webdesign-16824)
