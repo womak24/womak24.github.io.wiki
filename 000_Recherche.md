@@ -5,3 +5,6 @@
 # Link Styling
 * http://usabilitygeek.com/15-usability-guidelines-for-designing-web-site-links/
 * https://www.smashingmagazine.com/2010/02/the-definitive-guide-to-styling-web-links/
+
+# Nice
+* `&shy;`
