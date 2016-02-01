@@ -15,3 +15,4 @@
 * [Media query breakpoints](https://responsivedesign.is/develop/browser-feature-support/media-queries-for-common-device-breakpoints)
 * [H1](http://webdesign.tutsplus.com/articles/the-truth-about-multiple-h1-tags-in-the-html5-era--webdesign-16824)
 * [Position Menu on Phones](http://www.lukew.com/ff/entry.asp?1927)
+* [Bootstrap Cheat Sheet](http://www.cheatography.com/masonjo/cheat-sheets/bootstrap/)
