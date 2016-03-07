@@ -14,21 +14,21 @@ Das Kontakt Formular sollte auf jedem Server laufen, der PHP unterstützt.
 Folgende Einstellungen können in Zeile 11 geändert werden:
 
 Email Daten Einstellungen
-     $to = 'hackberd@gmail.com'; // Ziel der Kontakt Emails !!!!!!!!!
-     $from = 'kontakt@Womak24.de'; // Absende Email
-     $subject = 'Schaden melden Womak24'; // Titel der Email
-
+      $to = 'hackberd@gmail.com'; // Ziel der Kontakt Emails !!!!!!!!!
+      $from = 'kontakt@Womak24.de'; // Absende Email
+      $subject = 'Schaden melden Womak24'; // Titel der Email
+ 
 
 Bild Upload Einstellungen
-     $max_allowed_file_size = 3000; // Maximale Größe in KB
-     $allowed_extensions = array("jpg", "jpeg", "gif", "bmp", "png");  // Zugelassene Datentypen, Falls hier einer hinzugefügt wird, muss er auch in das accept html Element in Zeile 224 hinzugefügt werden
+      $max_allowed_file_size = 3000; // Maximale Größe in KB
+      $allowed_extensions = array("jpg", "jpeg", "gif", "bmp", "png");  // Zugelassene Datentypen, Falls hier einer hinzugefügt wird, muss er auch in das accept html Element in Zeile 224 hinzugefügt werden
 
 SMTP-Server Einstellungen (Ab Zeile 21)
-     $smtp_server = 'smtp.gmail.com';
-     $smtp_user = 'username';
-     $smtp_passwort = 'passwort';
-     $smtp_port = 587;
-     $smtp_verschluesselung = 'tls'; // 'ssl' auch moeglich   
+      $smtp_server = 'smtp.gmail.com';
+      $smtp_user = 'username';
+      $smtp_passwort = 'passwort';
+      $smtp_port = 587;
+      $smtp_verschluesselung = 'tls'; // 'ssl' auch moeglich   
 
 Um es auch offline ansehen zu können verwendest du am besten XAMPP und änderst den Ordner aus dem Apache served auf den _site Ordner.
 Dazu änderst du "DocumentRoot" in httpd.conf auf "derWegHierhin/womak/womak24.github.io/_site" (Über Configure in XAMPP)
