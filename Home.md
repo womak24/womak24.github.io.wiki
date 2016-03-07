@@ -14,16 +14,19 @@ Das Kontakt Formular sollte auf jedem Server laufen, der PHP unterstützt.
 Folgende Einstellungen können in Zeile 11 geändert werden:
 
 Email Daten Einstellungen
+
       $to = 'hackberd@gmail.com'; // Ziel der Kontakt Emails !!!!!!!!!
       $from = 'kontakt@Womak24.de'; // Absende Email
       $subject = 'Schaden melden Womak24'; // Titel der Email
  
 
 Bild Upload Einstellungen
+
       $max_allowed_file_size = 3000; // Maximale Größe in KB
       $allowed_extensions = array("jpg", "jpeg", "gif", "bmp", "png");  // Zugelassene Datentypen, Falls hier einer hinzugefügt wird, muss er auch in das accept html Element in Zeile 224 hinzugefügt werden
 
 SMTP-Server Einstellungen (Ab Zeile 21)
+
       $smtp_server = 'smtp.gmail.com';
       $smtp_user = 'username';
       $smtp_passwort = 'passwort';
