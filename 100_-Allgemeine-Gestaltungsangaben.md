@@ -1,5 +1,6 @@
 **Generelle Voreinstellungen**
 
+* Jekyll Version: jekyll 3.4.3 (damit funktioniert es auf jeden Fall)
 * Bootstrap v3.3.6 - [getbootstrap.com](http://getbootstrap.com/)
 * Bootswatch: "Flatly" - [bootswatch.com](https://bootswatch.com/flatly/)
 
